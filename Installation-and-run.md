@@ -126,3 +126,9 @@ source /path/to/scripts/petalosim_setup.sh
 
 It will set the `PETALODIR` variable to the top level directory of the installation. 
 
+To run petalosim, just type
+
+```
+bin/petalo -b -n numb_of_events init_macro_filename
+```
+
