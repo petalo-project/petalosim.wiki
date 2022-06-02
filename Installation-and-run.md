@@ -89,7 +89,22 @@ After the installation, you need to have the following environment variables def
 4. hdf5 lib directory added to the LD_LIBRARY_PATH (or DYLD_LIBRARY_PATH for macOS) variable.
 
 ### NEST
-The NEST code simulates charge and scintillation yields in noble gases.
+The NEST code simulates charge and scintillation yields in noble gases. You can download the version adapted to `petalosim` doing:
+
+```
+git clone git@github.com:petalo-project/nest.git
+```
+
+and changing to the `petalo` branch:
+
+```
+git checkout petalo
+```
+
+Once you have installed NEST, make sure to have the following environment variables defined:
+1. NEST include directory in your NEST_INC variable.
+2. NEST library directory (lib or lib64) in your NEST_LIB variable.
+
 
 ## Installation
 
