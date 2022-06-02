@@ -21,6 +21,7 @@ petalosim depends on the following third-party libraries:
 * ROOT
 * gsl
 * hdf5
+* NEST
 
 
 ### Geant4
@@ -86,6 +87,9 @@ After the installation, you need to have the following environment variables def
 2. hdf5 lib directory in your HDF5_LIB variable.
 3. hdf5 include directory in your HDF5_INC variable.
 4. hdf5 lib directory added to the LD_LIBRARY_PATH (or DYLD_LIBRARY_PATH for macOS) variable.
+
+### NEST
+The NEST code simulates charge and scintillation yields in noble gases.
 
 ## Installation
 
