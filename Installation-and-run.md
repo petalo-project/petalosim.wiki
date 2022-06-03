@@ -19,7 +19,6 @@ petalosim depends on the following third-party libraries:
 * Geant4
 * nexus
 * ROOT
-* gsl
 * hdf5
 * NEST
 
