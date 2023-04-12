@@ -18,7 +18,6 @@ petalosim depends on the following third-party libraries:
 
 * Geant4
 * nexus
-* ROOT
 * hdf5
 * NEST
 
@@ -64,19 +63,6 @@ petalosim depends on NEXUS for basic class management. You can download NEXUS fr
 1. The nexus bin directory in your PATH variable.
 2. The nexus lib directory in your LD_LIBRARY_PATH (or DYLD_LIBRARY_PATH for macOS systems) variable.
 
-### ROOT
-petalosim depends on ROOT for I/O and histogramming. You can download ROOT from [here](http://root.cern.ch). You should install a ROOT version >= 6.0.
-
-Once ROOT is installed, go to the `bin` directory and do:
-
-```
-source thisroot.sh
-```
-
-This script will do the following:
-1. Assign the path of the ROOT top-level directory to the ROOTSYS environment variable.
-2. Add `ROOTSYS/bin` to the PATH environment variable.
-3. Add `ROOTSYS/lib` to the LD_LIBRARY_PATH (or DYLD_LIBRARY_PATH for macOS) environment variable. 
 
 ### hdf5
 petalosim writes its output in hdf5 files, therefore depends on the hdf5 library. You can download it from [here](https://www.hdfgroup.org/downloads/hdf5/). 
